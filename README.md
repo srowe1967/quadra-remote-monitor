@@ -1,11 +1,2 @@
-# Q.U.A.D.R.A. Remote Monitor V0.2 TEST
-Read-only PWA, ausschließlich simulierte Daten. Keine Serververbindung, keine Tokens, keine Steuerbefehle. Original-Logo unverändert als logo.png; App-Icons aus dessen Symbolausschnitt.
-
-## Lokal testen
-Im entpackten Ordner `python3 -m http.server 8080` starten und http://localhost:8080 öffnen. Für iPhone HTTPS verwenden.
-
-## GitHub Pages
-Vorher V0.1 sichern (Commit/Tag). Alle Dateien dieses Ordners in das bisherige Veröffentlichungsverzeichnis hochladen, gleichnamige Dateien ersetzen. Keine Dateien mit Suffix „ 2“ hochladen. GitHub Pages Deployment abwarten. Safari öffnen, Teilen > Zum Home-Bildschirm. Bei altem Icon vorhandene Home-Bildschirm-Verknüpfung entfernen und neu hinzufügen. Service Worker aktualisiert den Demo-Cache.
-
-## Grenzen
-Keine Live-Daten, keine Dropbox-Authentifizierung, keine Push-Meldungen. Historie und Jobs sind Beispiele. Keine Änderungen am MediaServer. Sichere Live-Anbindung separat über authentifizierten Nur-Lese-Endpunkt oder privaten Dropbox-Transport. Kein iPhone-Gerätetest durchgeführt.
+# Q.U.A.D.R.A. Remote Monitor V0.3 TEST
+OAuth PKCE, read-only Dropbox. Upload all nine files to existing repository root. Open Safari, Einstellungen, Mit Dropbox verbinden. Tokens held in memory only; reload requires new login. No public links or secrets. Exporter not included. Dropbox app-folder status.json schema: schema:1, generated_at ISO timestamp, assets, ready, queued, errors, used, limit, sources, totalSources, network (number or null), history (numeric array), services (object of strings), workers (array of name,cpu,ram,free,online,jobs; jobs name,phase,progress,speed). Missing measurements null. No real filenames or private paths. OAuth and iOS integration require live test.
