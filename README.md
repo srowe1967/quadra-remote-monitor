@@ -1,2 +1,11 @@
-# Quadra Remote Monitor PWA V0.1
-Demo mit simulierten Daten, kein Zugriff auf den Firmenserver. Lokal: `python3 -m http.server 8080` im Paketordner. Für iPhone/iPad/Android statische Dateien auf einem autorisierten HTTPS-Host bereitstellen. iOS Safari: Teilen > Zum Home-Bildschirm. Android Chrome: App installieren / Zum Startbildschirm. Dropbox OAuth mit PKCE und minimalen Leserechten bzw. geschützter Backend-Schnittstelle muss noch implementiert werden. Keine Tokens in Quellcode oder öffentliche Freigabelinks. Live-Daten, Aktualität und Authentifizierung sind noch nicht implementiert. Demo läuft nur im Vordergrund; keine Push-Warnungen. Keine Änderungen am MediaServer.
+# Q.U.A.D.R.A. Remote Monitor V0.2 TEST
+Read-only PWA, ausschließlich simulierte Daten. Keine Serververbindung, keine Tokens, keine Steuerbefehle. Original-Logo unverändert als logo.png; App-Icons aus dessen Symbolausschnitt.
+
+## Lokal testen
+Im entpackten Ordner `python3 -m http.server 8080` starten und http://localhost:8080 öffnen. Für iPhone HTTPS verwenden.
+
+## GitHub Pages
+Vorher V0.1 sichern (Commit/Tag). Alle Dateien dieses Ordners in das bisherige Veröffentlichungsverzeichnis hochladen, gleichnamige Dateien ersetzen. Keine Dateien mit Suffix „ 2“ hochladen. GitHub Pages Deployment abwarten. Safari öffnen, Teilen > Zum Home-Bildschirm. Bei altem Icon vorhandene Home-Bildschirm-Verknüpfung entfernen und neu hinzufügen. Service Worker aktualisiert den Demo-Cache.
+
+## Grenzen
+Keine Live-Daten, keine Dropbox-Authentifizierung, keine Push-Meldungen. Historie und Jobs sind Beispiele. Keine Änderungen am MediaServer. Sichere Live-Anbindung separat über authentifizierten Nur-Lese-Endpunkt oder privaten Dropbox-Transport. Kein iPhone-Gerätetest durchgeführt.
